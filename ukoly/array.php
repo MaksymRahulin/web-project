@@ -33,3 +33,36 @@ foreach($temperatures as $val){
     }
 }
 echo "Dny s >23°C: $countHotDay";
+
+
+echo "<h1>Ukol E</h1>";
+$product = [
+    "Nazev" => "Jablko",
+    "Kategorie" => "Ovoce",
+    "Cena" => 10.0,
+    "Skladem" => 50
+];
+
+echo "<table>";
+    foreach($product as $key => $value){
+    echo "<tr>";
+        echo "<td>$key</td>";
+        echo "<td>$value</td";
+    echo "</tr>";
+    }
+echo "</table>";
+
+echo "<h1>Ukol F</h1>";
+$coupons = ["LETO20", "STUDENT15", "VIP50"];
+$enteredCoupon = "STUDENT15";
+if(in_array($enteredCoupon, $coupons)){
+    echo "<p>Kupon byl prijat</p>";
+} else echo "<p>Kupon nebyl prijat</p>";
+
+echo "<h1>Ukol G</h1>";
+    $points = [12, 18, 25, 30];
+    echo $points[0] . "<br>"; //musime zadat index
+    foreach ($points as $value) { //promena do ktere zapisime hodnotu pola ne musi mit stejnou nazvu jako same pole
+    echo "Body: $value<br>";
+    }
+    echo "Poslední hodnota: " . $points[sizeof($points)-1]; //indexuje od 0 a vypsat posledni hodnotu v poli je lehci pres sizeof() nebo count()
